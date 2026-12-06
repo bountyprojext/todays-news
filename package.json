@@ -1,0 +1,9 @@
+{
+  "name": "todays-news",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
